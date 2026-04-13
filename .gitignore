@@ -1,36 +1,32 @@
-# OS / editor
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
-
-# Logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
 # Python
 __pycache__/
 *.py[cod]
 *.pyo
 *.pyd
 .Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .venv/
 venv/
 env/
-.env
 
-# FastAPI / training artifacts
-backend/app/trained_model/*.pkl
-!backend/app/trained_model/.gitkeep
+# FastAPI / local env
+.env
+.env.*
+
+# Model artifacts
+backend/app/trained_model/random_forest_model.pkl
 
 # Frontend
 frontend/node_modules/
 frontend/dist/
+frontend/.vite/
+frontend/.vite-temp/
 
-# Build / cache
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
-.cache/
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
