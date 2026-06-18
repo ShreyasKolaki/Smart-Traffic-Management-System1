@@ -1,5 +1,5 @@
 import { useState, useEffect, useRef } from "react";
-import { predictTraffic } from "../services/api";
+import { predictTraffic } from "../services/api.js";
 
 const initialForm = {
   lane_a: 20,
