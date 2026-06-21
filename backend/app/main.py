@@ -20,6 +20,7 @@ app.add_middleware(
 )
 
 app.include_router(traffic_router, prefix=settings.api_prefix)
+app.include_router(traffic_router, prefix="")
 
 
 @app.get("/")
