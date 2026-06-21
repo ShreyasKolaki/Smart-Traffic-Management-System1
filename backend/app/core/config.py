@@ -18,7 +18,7 @@ class Settings(BaseSettings):
     app_name: str = "Smart Traffic Management System"
     app_version: str = "0.1.0"
     api_prefix: str = "/api"
-    cors_origins: CorsOriginsType = ["http://localhost:5173", "http://127.0.0.1:5173"]
+    cors_origins: CorsOriginsType = ["*"]
     model_path: Path = BASE_DIR / "app" / "trained_model" / "random_forest_model.pkl"
 
     @field_validator("cors_origins", mode="before")
